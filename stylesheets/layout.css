@@ -49,7 +49,8 @@
 .screen3 {
     display: flex;
     width: 100vw;
-    height: 12vw;
+    height: 20vh;
+    background-color:#2E2D2B;
     overflow: hidden;
     flex-wrap: wrap;
     align-items: center;
@@ -57,7 +58,7 @@
 }
 .scrolling-text2 {
     font-family: 'Bank_Gothic', sans-serif;
-    color: #2E2D2B;
+    color: #e9e9e9;
     font-weight: 500;
     font-size: 190px;
     margin: auto;
