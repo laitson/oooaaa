@@ -1,4 +1,15 @@
 
+body {
+    background-color: #F44336;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+.container-block {
+    width: 98%;
+    margin: 1%;
+    box-sizing: border-box;
+}
 .top-frame {
     display: flex;
     flex-direction: column;
@@ -7,81 +18,95 @@
     position: relative;
     overflow: hidden;
     background-color: #e9e9e9;
-    height: 10vw;
+    height: 15vh;
+    margin: 1%;
 }
 
 .scrolling-text{
     font-family: 'Bank_Gothic', sans-serif;
     color: #2E2D2B;
     font-weight: 500;
-        font-size: 150px;
-        margin: auto;
+    font-size: 150px;
+    position: absolute;
+    margin: auto;
+    animation: scroll-right 12s linear infinite;
 }
 .screen2 {
     display: flex;
-    width: 100vw;
-    height: 10vw;
+    width: 98vw;
+    height: auto;
     overflow: hidden;
     flex-wrap: wrap;
+    margin: 1%;
+    justify-content: space-between
 }
 
 .controllers {
     position: relative;
-    width: 29.1vw;
-    height: 10vw;
-    background-size: contain;
+    width: 26vw;
+    height: 21vh;
+    background-size: cover;
     background-image: url(../images/controllers.svg);
+    justify-content: space-between;
 }
 .buttons {
         position: relative;
-        width: 22.8vw;
-        height: 10vw;
-        background-size: contain;
+        width: 20.3vw;
+        height: 21vh;
+        background-size: cover;
         background-image: url(../images/buttons.svg);
+        
     }
 .eye {
         position: relative;
-        width: 38.3vw;
-        height: 10vw;
-        background-size: contain;
+        width: 35vw;
+        height: 21vh;
+        background-size: cover;
         background-image: url(../images/eye.svg);
     }
 .screen3 {
     display: flex;
-    width: 100vw;
-    height: 20vh;
+    width: 98vw;
+    height: 25vh;
     background-color:#2E2D2B;
     overflow: hidden;
     flex-wrap: wrap;
     align-items: center;
     justify-content: center;
+    margin: 1%;
+    position: relative;
 }
 .scrolling-text2 {
     font-family: 'Bank_Gothic', sans-serif;
     color: #e9e9e9;
+    position: absolute;
     font-weight: 500;
-    font-size: 190px;
-    margin: auto;
-    white-space: nowrap;
+    font-size: 280px;
+    animation: scroll-left 5s linear infinite;
+    margin: 1%;
 }
 .screen4 {
     display: flex;
-    width: 100vw;
-    height: 22vw;
+    width: 98vw;
+    height: 33vw;
     overflow: hidden;
     flex-wrap: wrap;
+    margin: 1%;
+    justify-content: space-between;
 }
 .tube1 {
     position: relative;
-    width: 29.1vw;
-    height: 21vw;
-    background-size: contain;
+    width: 38vw;
+     height: auto;
+    background-size: cover;
     background-image: url(../images/tube1.gif);
+    justify-content: space-between;
 }
 .pie-chart1 {
     position: relative;
-    width: 37.4vw;
-    height: 21vw;
-    background-size: contain;
+    width: 58vw;
+    height: auto;
+    background-size: cover;
     background-image: url(../images/pie-chart1.gif);
+    justify-content: space-between;
 }
